@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "vampirismo",
+  "version": "${version}",
+  "name": "Vampirismo",
+  "description": "Mod de vampirismo para versões recentes do Minecraft.",
+  "authors": [
+    "Animations"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.animations.vampirismo.VampirismoMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
